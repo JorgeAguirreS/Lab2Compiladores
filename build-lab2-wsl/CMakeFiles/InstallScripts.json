@@ -1,8 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/cmake_install.cmake",
-		"/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

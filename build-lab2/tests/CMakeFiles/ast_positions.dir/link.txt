@@ -1,3 +1,0 @@
-"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\ast_positions.dir/objects.a
-C:\msys64\mingw64\bin\ar.exe qc CMakeFiles\ast_positions.dir/objects.a @CMakeFiles\ast_positions.dir\objects1.rsp
-C:\msys64\mingw64\bin\c++.exe -g -Wl,--whole-archive CMakeFiles\ast_positions.dir/objects.a -Wl,--no-whole-archive -o ast_positions.exe -Wl,--out-implib,libast_positions.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\ast_positions.dir\linkLibs.rsp

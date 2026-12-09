@@ -1,2 +1,0 @@
-/usr/bin/ar qc libminilang_core.a CMakeFiles/minilang_core.dir/src/Lexer.cpp.o CMakeFiles/minilang_core.dir/src/ParserTasks.cpp.o CMakeFiles/minilang_core.dir/src/Semantic.cpp.o CMakeFiles/minilang_core.dir/src/SemanticTasks.cpp.o CMakeFiles/minilang_core.dir/src/Interpreter.cpp.o CMakeFiles/minilang_core.dir/src/InterpreterTasks.cpp.o
-/usr/bin/ranlib libminilang_core.a

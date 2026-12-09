@@ -1,0 +1,34 @@
+# Directorios de compilacion
+/build/
+/build-*/
+/cmake-build-*/
+
+# Archivos generados por CMake y CTest
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+DartConfiguration.tcl
+Testing/
+Makefile
+CMakeUserPresets.json
+
+# Binarios y archivos intermedios de C++
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.pdb
+*.ilk
+/minilang
+/tests/ast_positions
+/tests/runtime_fixtures
+
+# Cache de Python y configuracion local de Visual Studio
+__pycache__/
+*.py[cod]
+.vs/
+*.user

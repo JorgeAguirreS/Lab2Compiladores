@@ -1,1 +1,0 @@
-/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/ast_positions.dir/link.d CMakeFiles/ast_positions.dir/AstPositions.cpp.o -o ast_positions  ../libminilang_core.a
