@@ -1,0 +1,3 @@
+int amount;
+read amount;
+print amount * 2;

@@ -1,0 +1,16 @@
+add_executable(runtime_fixtures RuntimeFixtures.cpp)
+target_link_libraries(runtime_fixtures PRIVATE minilang_core)
+execute_process(COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/Checks.py" --list
+    OUTPUT_VARIABLE cases OUTPUT_STRIP_TRAILING_WHITESPACE COMMAND_ERROR_IS_FATAL ANY)
+foreach(case IN LISTS cases)
+    string(REPLACE ":" ";" fields "${case}")
+    list(GET fields 0 name)
+    list(GET fields 1 label)
+    add_test(NAME "${name}" COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/Checks.py"
+        "${name}" $<TARGET_FILE:minilang> $<TARGET_FILE:runtime_fixtures>)
+    set_tests_properties("${name}" PROPERTIES LABELS "${label}" TIMEOUT 7)
+endforeach()
+add_executable(ast_positions AstPositions.cpp)
+target_link_libraries(ast_positions PRIVATE minilang_core)
+add_test(NAME ast_locations COMMAND ast_positions)
+set_tests_properties(ast_locations PROPERTIES LABELS ast TIMEOUT 7)

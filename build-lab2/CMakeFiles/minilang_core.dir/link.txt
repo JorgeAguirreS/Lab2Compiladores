@@ -1,0 +1,2 @@
+C:\msys64\mingw64\bin\ar.exe qc libminilang_core.a CMakeFiles/minilang_core.dir/src/Lexer.cpp.obj CMakeFiles/minilang_core.dir/src/ParserTasks.cpp.obj CMakeFiles/minilang_core.dir/src/Semantic.cpp.obj CMakeFiles/minilang_core.dir/src/SemanticTasks.cpp.obj CMakeFiles/minilang_core.dir/src/Interpreter.cpp.obj CMakeFiles/minilang_core.dir/src/InterpreterTasks.cpp.obj
+C:\msys64\mingw64\bin\ranlib.exe libminilang_core.a

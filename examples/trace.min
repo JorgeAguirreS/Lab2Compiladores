@@ -1,0 +1,6 @@
+int units = 4;
+{
+    int units = 7;
+    print units * 2;
+}
+print units;

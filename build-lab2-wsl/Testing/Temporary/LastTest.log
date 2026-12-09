@@ -1,0 +1,597 @@
+Start testing: Dec 08 23:11 CST
+----------------------------------------------------------
+1/39 Testing: ast_parentheses
+1/39 Test: ast_parentheses
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "ast_parentheses" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"ast_parentheses" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"ast_parentheses" end time: Dec 08 23:11 CST
+"ast_parentheses" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/39 Testing: ast_left_fold
+2/39 Test: ast_left_fold
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "ast_left_fold" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"ast_left_fold" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"ast_left_fold" end time: Dec 08 23:11 CST
+"ast_left_fold" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/39 Testing: ast_syntax_only
+3/39 Test: ast_syntax_only
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "ast_syntax_only" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"ast_syntax_only" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"ast_syntax_only" end time: Dec 08 23:11 CST
+"ast_syntax_only" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/39 Testing: ast_optional
+4/39 Test: ast_optional
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "ast_optional" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"ast_optional" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"ast_optional" end time: Dec 08 23:11 CST
+"ast_optional" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/39 Testing: ast_for_optionals
+5/39 Test: ast_for_optionals
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "ast_for_optionals" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"ast_for_optionals" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"ast_for_optionals" end time: Dec 08 23:11 CST
+"ast_for_optionals" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/39 Testing: syntax_chained_assign
+6/39 Test: syntax_chained_assign
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "syntax_chained_assign" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"syntax_chained_assign" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"syntax_chained_assign" end time: Dec 08 23:11 CST
+"syntax_chained_assign" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/39 Testing: syntax_expected_operand
+7/39 Test: syntax_expected_operand
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "syntax_expected_operand" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"syntax_expected_operand" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"syntax_expected_operand" end time: Dec 08 23:11 CST
+"syntax_expected_operand" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/39 Testing: syntax_range
+8/39 Test: syntax_range
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "syntax_range" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"syntax_range" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"syntax_range" end time: Dec 08 23:11 CST
+"syntax_range" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/39 Testing: syntax_minimum_literal
+9/39 Test: syntax_minimum_literal
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "syntax_minimum_literal" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"syntax_minimum_literal" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"syntax_minimum_literal" end time: Dec 08 23:11 CST
+"syntax_minimum_literal" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/39 Testing: syntax_leading_zeros
+10/39 Test: syntax_leading_zeros
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "syntax_leading_zeros" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"syntax_leading_zeros" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"syntax_leading_zeros" end time: Dec 08 23:11 CST
+"syntax_leading_zeros" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/39 Testing: syntax_braces
+11/39 Test: syntax_braces
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "syntax_braces" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"syntax_braces" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"syntax_braces" end time: Dec 08 23:11 CST
+"syntax_braces" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/39 Testing: semantic_shadow_recursion
+12/39 Test: semantic_shadow_recursion
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "semantic_shadow_recursion" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"semantic_shadow_recursion" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"semantic_shadow_recursion" end time: Dec 08 23:11 CST
+"semantic_shadow_recursion" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/39 Testing: semantic_undeclared
+13/39 Test: semantic_undeclared
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "semantic_undeclared" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"semantic_undeclared" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"semantic_undeclared" end time: Dec 08 23:11 CST
+"semantic_undeclared" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/39 Testing: semantic_duplicate_param
+14/39 Test: semantic_duplicate_param
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "semantic_duplicate_param" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"semantic_duplicate_param" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"semantic_duplicate_param" end time: Dec 08 23:11 CST
+"semantic_duplicate_param" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/39 Testing: semantic_type
+15/39 Test: semantic_type
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "semantic_type" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"semantic_type" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"semantic_type" end time: Dec 08 23:11 CST
+"semantic_type" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/39 Testing: semantic_assign_type
+16/39 Test: semantic_assign_type
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "semantic_assign_type" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"semantic_assign_type" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"semantic_assign_type" end time: Dec 08 23:11 CST
+"semantic_assign_type" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/39 Testing: semantic_condition
+17/39 Test: semantic_condition
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "semantic_condition" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"semantic_condition" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"semantic_condition" end time: Dec 08 23:11 CST
+"semantic_condition" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/39 Testing: semantic_for_scope
+18/39 Test: semantic_for_scope
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "semantic_for_scope" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"semantic_for_scope" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"semantic_for_scope" end time: Dec 08 23:11 CST
+"semantic_for_scope" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/39 Testing: semantic_arity
+19/39 Test: semantic_arity
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "semantic_arity" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"semantic_arity" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"semantic_arity" end time: Dec 08 23:11 CST
+"semantic_arity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/39 Testing: semantic_arg_type
+20/39 Test: semantic_arg_type
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "semantic_arg_type" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"semantic_arg_type" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"semantic_arg_type" end time: Dec 08 23:11 CST
+"semantic_arg_type" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/39 Testing: semantic_void_value
+21/39 Test: semantic_void_value
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "semantic_void_value" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"semantic_void_value" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"semantic_void_value" end time: Dec 08 23:11 CST
+"semantic_void_value" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/39 Testing: semantic_return_type
+22/39 Test: semantic_return_type
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "semantic_return_type" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"semantic_return_type" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"semantic_return_type" end time: Dec 08 23:11 CST
+"semantic_return_type" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/39 Testing: semantic_return_missing
+23/39 Test: semantic_return_missing
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "semantic_return_missing" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"semantic_return_missing" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"semantic_return_missing" end time: Dec 08 23:11 CST
+"semantic_return_missing" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/39 Testing: semantic_return_global
+24/39 Test: semantic_return_global
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "semantic_return_global" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"semantic_return_global" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"semantic_return_global" end time: Dec 08 23:11 CST
+"semantic_return_global" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/39 Testing: semantic_no_io
+25/39 Test: semantic_no_io
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "semantic_no_io" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"semantic_no_io" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"semantic_no_io" end time: Dec 08 23:11 CST
+"semantic_no_io" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/39 Testing: semantic_failure_gates_runtime
+26/39 Test: semantic_failure_gates_runtime
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "semantic_failure_gates_runtime" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"semantic_failure_gates_runtime" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"semantic_failure_gates_runtime" end time: Dec 08 23:11 CST
+"semantic_failure_gates_runtime" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/39 Testing: runtime_direct_logic
+27/39 Test: runtime_direct_logic
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "runtime_direct_logic" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"runtime_direct_logic" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"runtime_direct_logic" end time: Dec 08 23:11 CST
+"runtime_direct_logic" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/39 Testing: runtime_direct_assign
+28/39 Test: runtime_direct_assign
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "runtime_direct_assign" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"runtime_direct_assign" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"runtime_direct_assign" end time: Dec 08 23:11 CST
+"runtime_direct_assign" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/39 Testing: runtime_direct_flow
+29/39 Test: runtime_direct_flow
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "runtime_direct_flow" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"runtime_direct_flow" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"runtime_direct_flow" end time: Dec 08 23:11 CST
+"runtime_direct_flow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/39 Testing: runtime_div_zero
+30/39 Test: runtime_div_zero
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "runtime_div_zero" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"runtime_div_zero" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Passed.
+"runtime_div_zero" end time: Dec 08 23:11 CST
+"runtime_div_zero" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/39 Testing: runtime_bad_read
+31/39 Test: runtime_bad_read
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "runtime_bad_read" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"runtime_bad_read" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"runtime_bad_read" end time: Dec 08 23:11 CST
+"runtime_bad_read" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/39 Testing: runtime_depth
+32/39 Test: runtime_depth
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "runtime_depth" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"runtime_depth" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"runtime_depth" end time: Dec 08 23:11 CST
+"runtime_depth" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/39 Testing: runtime_io
+33/39 Test: runtime_io
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "runtime_io" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"runtime_io" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"runtime_io" end time: Dec 08 23:11 CST
+"runtime_io" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/39 Testing: runtime_call_frame
+34/39 Test: runtime_call_frame
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "runtime_call_frame" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"runtime_call_frame" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"runtime_call_frame" end time: Dec 08 23:11 CST
+"runtime_call_frame" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/39 Testing: runtime_for_return
+35/39 Test: runtime_for_return
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "runtime_for_return" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"runtime_for_return" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"runtime_for_return" end time: Dec 08 23:11 CST
+"runtime_for_return" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/39 Testing: runtime_order
+36/39 Test: runtime_order
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "runtime_order" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"runtime_order" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"runtime_order" end time: Dec 08 23:11 CST
+"runtime_order" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/39 Testing: e2e_check
+37/39 Test: e2e_check
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "e2e_check" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"e2e_check" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"e2e_check" end time: Dec 08 23:11 CST
+"e2e_check" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/39 Testing: e2e_pipeline
+38/39 Test: e2e_pipeline
+Command: "/usr/bin/python3" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/tests/Checks.py" "e2e_pipeline" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/minilang" "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/runtime_fixtures"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"e2e_pipeline" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"e2e_pipeline" end time: Dec 08 23:11 CST
+"e2e_pipeline" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/39 Testing: ast_locations
+39/39 Test: ast_locations
+Command: "/mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests/ast_positions"
+Directory: /mnt/c/Users/Jorge Aguirre/Desktop/Lab2-MiniLang-AST-Semantics-Interpreter/build-lab2-wsl/tests
+"ast_locations" start time: Dec 08 23:11 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ast_locations" end time: Dec 08 23:11 CST
+"ast_locations" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 08 23:11 CST
+
+ast =   0.87 sec*proc
+
+end-to-end =   0.15 sec*proc
+
+runtime =   0.85 sec*proc
+
+semantic =   1.18 sec*proc
+

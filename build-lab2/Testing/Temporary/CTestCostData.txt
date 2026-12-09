@@ -1,0 +1,79 @@
+ast_parentheses 0 0
+ast_left_fold 0 0
+ast_syntax_only 0 0
+ast_optional 0 0
+ast_for_optionals 0 0
+syntax_chained_assign 0 0
+syntax_expected_operand 0 0
+syntax_range 0 0
+syntax_minimum_literal 0 0
+syntax_leading_zeros 0 0
+syntax_braces 0 0
+semantic_shadow_recursion 0 0
+semantic_undeclared 0 0
+semantic_duplicate_param 0 0
+semantic_type 0 0
+semantic_assign_type 0 0
+semantic_condition 0 0
+semantic_for_scope 0 0
+semantic_arity 0 0
+semantic_arg_type 0 0
+semantic_void_value 0 0
+semantic_return_type 0 0
+semantic_return_missing 0 0
+semantic_return_global 0 0
+semantic_no_io 0 0
+semantic_failure_gates_runtime 0 0
+runtime_direct_logic 0 0
+runtime_direct_assign 0 0
+runtime_direct_flow 0 0
+runtime_div_zero 0 0
+runtime_bad_read 0 0
+runtime_depth 0 0
+runtime_io 0 0
+runtime_call_frame 0 0
+runtime_for_return 0 0
+runtime_order 0 0
+e2e_check 0 0
+e2e_pipeline 0 0
+ast_locations 0 0
+---
+ast_parentheses
+ast_left_fold
+ast_syntax_only
+ast_optional
+ast_for_optionals
+syntax_chained_assign
+syntax_expected_operand
+syntax_range
+syntax_minimum_literal
+syntax_leading_zeros
+syntax_braces
+semantic_shadow_recursion
+semantic_undeclared
+semantic_duplicate_param
+semantic_type
+semantic_assign_type
+semantic_condition
+semantic_for_scope
+semantic_arity
+semantic_arg_type
+semantic_void_value
+semantic_return_type
+semantic_return_missing
+semantic_return_global
+semantic_no_io
+semantic_failure_gates_runtime
+runtime_direct_logic
+runtime_direct_assign
+runtime_direct_flow
+runtime_div_zero
+runtime_bad_read
+runtime_depth
+runtime_io
+runtime_call_frame
+runtime_for_return
+runtime_order
+e2e_check
+e2e_pipeline
+ast_locations

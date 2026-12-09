@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/minilang.dir/link.d CMakeFiles/minilang.dir/src/Main.cpp.o -o minilang  libminilang_core.a
